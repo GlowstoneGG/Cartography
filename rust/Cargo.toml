@@ -1,0 +1,14 @@
+[package]
+name = "cartography"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Reader and writer for the Cartography (.carto) Minecraft map format"
+license = "MIT"
+
+[dependencies]
+crc32fast = "1"
+flate2 = "1"
+
+[dev-dependencies]
+serde_json = "1"
